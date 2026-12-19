@@ -48,7 +48,3 @@ class TestUserWithInvalidData:
     def test_should_raise_error_when_age_exceeds_150(self):
         with pytest.raises(ValueError, match="Invalid age"):
             User("John", "a@b.com", 200)
-
-
-def test_gagal_sengaja():
-    assert 1 == 2
